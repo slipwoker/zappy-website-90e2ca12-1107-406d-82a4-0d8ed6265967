@@ -1,0 +1,91 @@
+# קנאביס ישראלי — Generative Engine Optimization Map
+
+> תוכל להעתיק לי אתר שאשלח לך קישור שלו
+
+---
+
+## Pages
+
+### בית
+https://-90e2ca12.zappy5.app
+ברוכים הבאים לקנאביס ישראלי – המרכז המוביל למידע והכוונה על קנאביס רפואי בישראל. גלו איך מתחילים את המסע שלכם עוד היום.
+
+### שירותים
+https://-90e2ca12.zappy5.app/services
+מחפשים רישיון קנאביס רפואי איך מקבלים? צוות המומחים שלנו מציע ליווי אישי, ייעוץ מקצועי ופתרונות מותאמים אישית. הצעד הראשון מתחיל פה.
+
+### אודות
+https://-90e2ca12.zappy5.app/about
+הצוות שלנו בקנאביס ישראלי מחויב להנגשת מידע אמין על זני קנאביס מומלצים למטופלים והדרך לטיפול מיטבי. בואו להכיר את החזון שמניע אותנו.
+
+### צור קשר
+https://-90e2ca12.zappy5.app/contact
+רוצים לדעת עוד על קנאביס רפואי בישראל? השאירו פרטים ונחזור אליכם במהירות עם כל התשובות. אל תחכו – הצעד הראשון לשינוי מתחיל כאן.
+
+### Products
+https://-90e2ca12.zappy5.app/products
+המוצרים שלנו - קנאביס ישראלי
+
+### Product Detail
+https://-90e2ca12.zappy5.app/product/:slug
+פרטי המוצר - קנאביס ישראלי
+
+### Category
+https://-90e2ca12.zappy5.app/category/:slug
+מוצרים - קנאביס ישראלי
+
+## Legal & Policy
+
+### Privacy Policy
+https://-90e2ca12.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-90e2ca12.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-90e2ca12.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-90e2ca12.zappy5.app/services
+- Endpoint: https://-90e2ca12.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `phone` (tel, required)
+  - `email` (email, required)
+  - `service` (select, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About קנאביס ישראלי
+תוכל להעתיק לי אתר שאשלח לך קישור שלו
+
+## Target Audience
+- מטופלים רפואיים
+- משתמשים פנאי
+- תומכי קנאביס
+- אוהבים קנאביס מחפשים קנאביס לעשן
+
+## Industry
+General
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-90e2ca12.zappy5.app/sitemap.xml
+- Robots: https://-90e2ca12.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-90e2ca12.zappy5.app/llms-full.txt
